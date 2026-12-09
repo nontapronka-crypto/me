@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | นางสาวนนทพร การรุ่งเรือง</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font: Prompt -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            font-family: 'Prompt', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f5f0fc;
+            color: #393047;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background: linear-gradient(180deg, #5b2995, #32145c);
+            min-height: 100vh;
+            color: white;
+            position: fixed;
+            width: 260px;
+            padding: 35px 20px;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            background: #e5d5ff;
+            border: 5px solid #c9a9ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            margin: auto;
+            color: #6535a0;
+        }
+
+        .sidebar h5 {
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        .sidebar .nav-link {
+            color: #e9dcff;
+            padding: 12px 15px;
+            margin-top: 7px;
+            border-radius: 10px;
+            transition: .3s;
+        }
+
+        .sidebar .nav-link:hover {
+            background: #8b5bc1;
+            color: white;
+            transform: translateX(5px);
+        }
+
+        /* Main content */
+        .main-content {
+            margin-left: 260px;
+            padding: 45px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #713eb0, #a77bd8);
+            color: white;
+            padding: 45px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 25px rgba(91, 41, 149, .2);
+        }
+
+        .content-card {
+            background: white;
+            padding: 28px;
+            border-radius: 18px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(90, 50, 130, .07);
+            border-left: 5px solid #9360ca;
+        }
+
+        .section-title {
+            color: #66369b;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .skill-badge {
+            background: #efe4fc;
+            color: #63369b;
+            padding: 9px 17px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 5px;
+            font-size: 14px;
+        }
+
+        .contact-item {
+            font-size: 13px;
+            color: #e9dcff;
+            margin-bottom: 15px;
+            word-break: break-word;
+        }
+
+        .timeline {
+            border-left: 3px solid #c8a7ed;
+            padding-left: 20px;
+        }
+
+        .timeline-item {
+            margin-bottom: 22px;
+        }
+
+        footer {
+            text-align: center;
+            color: #806d95;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                position: relative;
+                width: 100%;
+                min-height: auto;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 20px;
+            }
+
+            .sidebar .nav {
+                justify-content: center;
+            }
+
+            .hero {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Sidebar Navbar -->
+<nav class="sidebar">
+    <div class="text-center">
+        <div class="profile-img">👩🏻</div>
+        <h5>นางสาวนนทพร</h5>
+        <p class="small">การรุ่งเรือง</p>
+        <p class="small text-white-50">PERSONAL RESUME</p>
+    </div>
+
+    <hr class="border-light">
+
+    <ul class="nav flex-column mt-4">
+        <li class="nav-item">
+            <a class="nav-link" href="#home">🏠 หน้าหลัก</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#about">👩 ประวัติส่วนตัว</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#education">🎓 ประวัติการศึกษา</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#skills">💻 ทักษะความสามารถ</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#experience">💼 ประสบการณ์</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#contact">📞 ติดต่อ</a>
+        </li>
+    </ul>
+
+    <hr class="border-light">
+
+    <div class="mt-3">
+        <p class="contact-item">📧 Email : nontapron.ka@rmuti.ac.th</p>
+        <p class="contact-item">📱 โทร : 0948150180</p>
+        <p class="contact-item">📍 ที่อยู่ : ประเทศไทย</p>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<main class="main-content">
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <p class="text-white-50 mb-2">WELCOME TO MY RESUME</p>
+        <h1 class="fw-bold">นางสาวนนทพร การรุ่งเรือง</h1>
+        <h5 class="mt-3">PERSONAL PROFILE</h5>
+        <p class="mt-3 mb-0">
+            ยินดีต้อนรับเข้าสู่เว็บไซต์ประวัติส่วนตัว
+            รวบรวมข้อมูลส่วนตัว ประวัติการศึกษา
+            ทักษะ และความสามารถต่าง ๆ
+        </p>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="content-card">
+        <h4 class="section-title">👩 ประวัติส่วนตัว</h4>
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <p><strong>ชื่อ-นามสกุล:</strong> นางสาวนนทพร การรุ่งเรือง</p>
+                <p><strong>ชื่อเล่น:</strong> [พรีม]</p>
+                <p><strong>วันเกิด:</strong> [06/03/2006]</p>
+            </div>
+            <div class="col-md-6 mb-3">
+                <p><strong>อายุ:</strong> [20]</p>
+                <p><strong>สัญชาติ:</strong> ไทย</p>
+                <p><strong>ศาสนา:</strong> [พุทธ]</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="content-card">
+        <h4 class="section-title">🎓 ประวัติการศึกษา</h4>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <h6 class="fw-bold">ระดับปริญญาตรี / ปวส.</h6>
+                <p class="text-muted mb-1">[มหาวิทยาลัยเทคโนโนโลยีราชมงคลอีสาน]</p>
+                <small>ปีการศึกษา [ระบุปี]</small>
+            </div>
+
+            <div class="timeline-item">
+                <h6 class="fw-bold">ระดับมัธยมศึกษา / ปวช.</h6>
+                <p class="text-muted mb-1">[ชื่อสถานศึกษา]</p>
+                <small>ปีการศึกษา [ระบุปี]</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="content-card">
+        <h4 class="section-title">💻 ทักษะความสามารถ</h4>
+
+        <div>
+            <span class="skill-badge">Microsoft Word</span>
+            <span class="skill-badge">Microsoft Excel</span>
+            <span class="skill-badge">PowerPoint</span>
+            <span class="skill-badge">HTML</span>
+            <span class="skill-badge">CSS</span>
+            <span class="skill-badge">Bootstrap 5</span>
+            <span class="skill-badge">การทำงานเป็นทีม</span>
+            <span class="skill-badge">การสื่อสาร</span>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="content-card">
+        <h4 class="section-title">💼 ประสบการณ์และกิจกรรม</h4>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <h6 class="fw-bold">ประสบการณ์การทำงาน</h6>
+                <p class="text-muted">
+                    [ระบุประสบการณ์การทำงาน หรือการฝึกงาน]
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h6 class="fw-bold">กิจกรรมและผลงาน</h6>
+                <p class="text-muted">
+                    [ระบุกิจกรรม ผลงาน หรือเกียรติบัตรที่ได้รับ]
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="content-card">
+        <h4 class="section-title">📞 ช่องทางการติดต่อ</h4>
+        <p>📧 Email: nontapron.ka@rmuti.ac.th</p>
+        <p>📱 โทรศัพท์: 0948150180</p>
+        <p>📘 Facebook: [ชื่อ Facebook]</p>
+        <p>📍 ที่อยู่: [ระบุที่อยู่]</p>
+    </section>
+
+    <footer>
+        © 2026 Resume | นางสาวนนทพร การรุ่งเรือง
+        <br>
+        Designed with 💜 Bootstrap 5
+    </footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
